@@ -1,0 +1,15 @@
+# Intelligence Analysis
+
+* [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/PsychofIntelNew.pdf), Richards J. Heuer, Jr.
+* [Quantitative Intelligence Analysis: Applied Analytic Models, Simulations, and Games](https://www.amazon.com/Quantitative-Intelligence-Analysis-Simulations-Professional/dp/1442235861), Edward Waltz
+
+# Measurement and Prediction
+
+* [How to Measure Anything: Finding the Value of Intangibles in Business](https://www.amazon.com/How-Measure-Anything-Intangibles-Business/dp/1118539273/), Douglas W. Hubbard
+
+# Cognitive Processes and Biases
+
+* [Mindware: Tools for Smart Thinking](https://www.amazon.com/Mindware-Thinking-Richard-E-Nisbett/dp/0374536244),  Richard E. Nisbett
+* [The Art of Thinking Clearly](https://www.amazon.com/Art-Thinking-Clearly-Rolf-Dobelli/dp/0062219693/), Rolf Dobelli
+* [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555/), Daniel Kahneman
+
