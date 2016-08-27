@@ -1,0 +1,2 @@
+* [argüman](http://en.arguman.org/): an open-source argument analysis platform
+* [Competing Hypotheses](http://competinghypotheses.org/): an open-source Analysis of Competing Hypotheses (ACH) framework written in PHP
