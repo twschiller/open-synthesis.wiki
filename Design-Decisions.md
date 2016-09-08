@@ -1,0 +1,21 @@
+This page documents the design/architecture decisions made by the project.
+
+## Programming Languages and Framework
+
+### Python
+
+We chose Python because it is currently the [2nd most popular language](https://pypl.github.io/PYPL.html), behind Java, and is now the first language that many people are exposed to. Additionally, we believe it will best enable people with diverse backgrounds (e.g., data science, machine learning, journalism) to collaborate on the code and the data.
+
+### Django
+
+Django is the most popular web framework for Python. As such, it has a robust ecosystem enabling us to focus development on the core features of Open Synthesis. Additionally, in the future, we can build a responsive front-end (e.g., using Angular or React) on top of Django (e.g., using Django REST).
+
+## Continuous Integration and Deployment
+
+### Travis CI
+
+Travis CI is used by many projects within the Django ecosystem, supports testing, and has close integration with GitHub.
+
+### Heroku
+
+As a Platform-as-as-Service, Heroku made it easy to get a prototype up and running. Heroku supports Python 3.5 out-of-the-box, unlike [Google App Engine](https://code.google.com/p/googleappengine/issues/detail?id=909). Heroku also made it easy to configure SSL to their SSL endpoint.
