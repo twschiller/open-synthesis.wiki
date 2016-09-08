@@ -21,3 +21,7 @@ Travis CI is used by many projects within the Django ecosystem, supports testing
 ### Heroku (Hosting)
 
 As a Platform-as-as-Service, Heroku made it easy to get a prototype up and running. Heroku supports Python 3.5 out-of-the-box, unlike [Google App Engine](https://code.google.com/p/googleappengine/issues/detail?id=909). Heroku also made it easy to configure SSL to their SSL endpoint.
+
+## Licensing
+
+The GPLv3 is consistent with the principles of the project. As an application (as opposed to a library), there is likely little benefit (e.g., adoption) to using a more permissive license (e.g., MIT).
