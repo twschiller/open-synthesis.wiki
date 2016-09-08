@@ -12,10 +12,12 @@ Django is the most popular web framework for Python. As such, it has a robust ec
 
 ## Continuous Integration and Deployment
 
-### Travis CI
+Open Synthesis should not be tied to a particular 3rd-party provider. Therefore, we must ensure that the deployment pipeline and hosting only depends on widespread standards.
+
+### Travis CI (Continuous Integration)
 
 Travis CI is used by many projects within the Django ecosystem, supports testing, and has close integration with GitHub.
 
-### Heroku
+### Heroku (Hosting)
 
 As a Platform-as-as-Service, Heroku made it easy to get a prototype up and running. Heroku supports Python 3.5 out-of-the-box, unlike [Google App Engine](https://code.google.com/p/googleappengine/issues/detail?id=909). Heroku also made it easy to configure SSL to their SSL endpoint.
