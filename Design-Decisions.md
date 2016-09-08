@@ -24,4 +24,4 @@ As a Platform-as-as-Service, Heroku made it easy to get a prototype up and runni
 
 ## Licensing
 
-The GPLv3 is consistent with the principles of the project. As an application (as opposed to a library), there is likely little benefit (e.g., adoption) to using a more permissive license (e.g., MIT).
+The foundations of the [GPLv3](https://www.gnu.org/licenses/quick-guide-gplv3.en.html) are consistent with the principles of this project. As an web application (as opposed to a library), there is likely little benefit (e.g., to adoption) to using a more permissive license (e.g., MIT).
