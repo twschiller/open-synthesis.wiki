@@ -24,4 +24,8 @@ As a Platform-as-as-Service, Heroku made it easy to get a prototype up and runni
 
 ## Licensing
 
+### Source Code License
 The foundations of the [GPLv3](https://www.gnu.org/licenses/quick-guide-gplv3.en.html) are consistent with the principles of this project. As an web application (as opposed to a library), there is likely little benefit (e.g., to adoption) to using a more permissive license (e.g., MIT).
+
+### Content License
+The project website uses a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) because it aligns with the open ideals of the project. Wikipedia uses an earlier version of the license.
