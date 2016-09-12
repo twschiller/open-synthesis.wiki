@@ -63,9 +63,13 @@ All new code should include tests that:
 
 The code coverage configuration is maintained in the [.coveragerc](https://github.com/twschiller/open-synthesis/blob/master/.coveragerc) file. [Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
 
+# Django Configuration
+
+We use [Django's system check framework](https://docs.djangoproject.com/en/1.10/ref/checks/) to identify common problems. [Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
+
 # Security Scanning
 
-We do not currently have any automatic checks that run for application security. See: https://github.com/twschiller/open-synthesis/issues/63
+Aside from the checks performed by Django's system checks (see above), we do not currently have any automatic checks for application security. See: https://github.com/twschiller/open-synthesis/issues/63
 
 # Accessibility Scanning
 
