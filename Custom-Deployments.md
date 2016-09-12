@@ -37,7 +37,7 @@ $ heroku addons:create sendgrid:starter
 $ heroku addons:create memcachier:dev
 ```
 
-Set the application's environment configuration. Refer to the Configuration Options section below for details. Note that `DJANGO_SECRET_KEY` should be a random string containing least 50 characters (do not use '`...`').
+Set the application's environment configuration. Refer to the Configuration Options section below for details. Note that `DJANGO_SECRET_KEY` should be a random string containing least 50 characters (do not use '`...`'). 
 
 ```sh
 $ heroku config:set SITE_NAME="Custom Synthesis"
@@ -75,7 +75,7 @@ $ heroku open
 # Configuration Options
 
 ### Required Options
-* `SITE_NAME`: The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use "Open Synthesis" as the name because may cause confusion with the official website.
+* `SITE_NAME`: The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use the name "Open Synthesis" because may it cause confusion between your deployment and the official website.
 * `SITE_DOMAIN`: The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app
 * `ADMIN_EMAIL_ADDRESS`: Website admin's email address. Used as default email address for sending/receiving email
 * `DJANGO_SECRET_KEY`: A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you.
