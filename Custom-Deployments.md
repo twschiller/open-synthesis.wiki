@@ -1,6 +1,8 @@
 # Custom Deployments
 
-Running your own instance of the Open Synthesis platform enables you to establish the policies that are best for your community. For example: 
+Running your own instance of the Open Synthesis platform enables you to establish the policies that are best for your community. For example, you might want to run a private instance for your company's team. Alternatively, you might want to try operating a deployment without moderation.
+
+Currently, you can configure the following policies for your deployment:
 
 * Members-only: a user must be logged-in to view pages
 * Invitation-only: the administrator must invite a user for them to be able to signup
@@ -22,9 +24,12 @@ Before deploying, Heroku will ask you to configure your deployment. Refer to the
 
 ## Heroku CLI
 
-Download and install [the Heroku Command Line](https://devcenter.heroku.com/articles/heroku-command-line)
+Clone the platform from GitHub:
+```sh
+$ git clone https://github.com/twschiller/open-synthesis.git
+```
 
-Create a new Heroku application:
+Create a new Heroku application (requires [the Heroku Command Line](https://devcenter.heroku.com/articles/heroku-command-line)):
 ```sh
 $ heroku create
 ```
