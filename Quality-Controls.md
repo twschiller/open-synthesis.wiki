@@ -77,7 +77,7 @@ The `--deploy` flag runs additional checks for deployment environments (e.g., ma
 
 # Performance Profiling
 
-## ORM Access Pattern
+## ORM Access Pattern Profiling
 
 We use [nplusone](https://github.com/jmcarp/nplusone) during testing and when running in DEBUG mode to detect potential N+1 access patterns.
 
