@@ -16,7 +16,7 @@ In the future, you will also be able to configure moderation requirements/behavi
 
 ## Heroku Deploy Button
 
-The Heroku button allows you to create a basic deployment with a single click. The basic deployment is free to run on Heroku because it only makes use of a free dyno and basic addons. NOTE: Heroku's free dynos [sleep after 30 minutes of inactivity](https://devcenter.heroku.com/articles/free-dyno-hours).
+The Heroku button allows you to create a basic deployment with a single click. The basic deployment is free to run on Heroku because it only makes use of a free dyno and basic addons. NOTE: Heroku's free dynos [sleep after 30 minutes of inactivity](https://devcenter.heroku.com/articles/free-dyno-hours). For information about upgrading/scaling your application, refer to the [Heroku Documentation](https://devcenter.heroku.com/articles/dynos#the-dyno-manager).
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
