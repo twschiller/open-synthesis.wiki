@@ -1,5 +1,10 @@
 # Goals
 
+[![Build Status](https://travis-ci.org/twschiller/open-synthesis.svg?branch=master)](https://travis-ci.org/twschiller/open-synthesis)
+[![Coverage Status](https://coveralls.io/repos/github/twschiller/open-synthesis/badge.svg?branch=master)](https://coveralls.io/github/twschiller/open-synthesis?branch=master)
+[![Code Climate Status](https://codeclimate.com/github/twschiller/open-synthesis/badges/gpa.svg)](https://codeclimate.com/github/twschiller/open-synthesis)
+[![Codacy Status](https://api.codacy.com/project/badge/Grade/f223127c989847b9b67cb63ace3ab086)](https://www.codacy.com/app/todd-schiller/open-synthesis)
+
 The goal of the automated quality controls is to:
 
 - Enable contributors to be immediately productive
@@ -36,7 +41,7 @@ You can use the `# pylint: disable=` directive to disable one or more checks for
         # NOTE: Django's ORM automatically generates a get_xxx_display() member variable
         return self.get_value_display()  # pylint: disable=no-member
 
-[Codacy](https://www.codacy.com/) is used to run Pylint checks on each commit and PR.
+[Codacy](https://www.codacy.com/) is used to run `Pylint` checks on each commit and PR.
 
 ## Code Climate
 
@@ -51,6 +56,8 @@ All new code should include tests that:
 - If you use `#pragma: no cover`, you should include a comment explaining why the code should be excluded from coverage reporting.
 
 The code coverage configuration is maintained in the [.coveragerc](https://github.com/twschiller/open-synthesis/blob/master/.coveragerc) file.
+
+[Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
 
 # Security Scanning
 
