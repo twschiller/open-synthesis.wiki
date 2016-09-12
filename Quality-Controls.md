@@ -26,7 +26,7 @@ Currently we aren't enforcing style guidelines within the testing modules.
 
 The `pep8` configuration for the project is maintained in the [tox.ini](https://github.com/twschiller/open-synthesis/blob/master/tox.ini) file.
 
-## Pylint
+## Pylint + Codacy
 
 The `Pylint` configuration for the project is maintained in the [pylintrc](https://github.com/twschiller/open-synthesis/blob/master/pylintrc) file. We use the default configuration along with some adjustments to account for the Django framework's behavior. For example, Django's ORM adds an `objects` member to each model.
 
@@ -35,6 +35,8 @@ You can use the `# pylint: disable=` directive to disable one or more checks for
     def __str__(self):
         # NOTE: Django's ORM automatically generates a get_xxx_display() member variable
         return self.get_value_display()  # pylint: disable=no-member
+
+[Codacy](https://www.codacy.com/) is used to run Pylint checks on each commit and PR.
 
 ## Code Climate
 
