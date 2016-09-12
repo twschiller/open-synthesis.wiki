@@ -1,12 +1,12 @@
 # Goals
 
-The goal of the automated quality controls are to:
+The goal of the automated quality controls is to:
 
 - Enable contributors to be immediately productive
 - Reduce unnecessary effort when reviewing contributions
 - Promote the stability (i.e. of functionality) and security of the software
 
-However, automated tools have limitations and can produce false positives (spurious warnings). *We should never degrade the quality of the code (e.g., readability) to accommodate the tools.* Instead, in these cases, we should document the limitation and ignore the warning.
+However, automated tools have limitations and can produce false positives. *We should never degrade the quality of the code (e.g., readability) to accommodate the tools.* Instead, in these cases, we should document the limitation and ignore the warning.
 
 # Code Style (Linting)
 
