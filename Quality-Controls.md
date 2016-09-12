@@ -1,8 +1,12 @@
 # Goals
 
+The goal of the automated quality controls are to:
+
 - Enable contributors to be immediately productive
 - Reduce unnecessary effort when reviewing contributions
 - Promote the stability (i.e. of functionality) and security of the software
+
+However, automated tools have limitations and can produce false positives (spurious warnings). *We should never degrade the quality of the code (e.g., readability) to accommodate the tools.* Instead, in these cases, we should document the limitation and ignore the warning.
 
 # Code Style (Linting)
 
@@ -10,7 +14,13 @@ Python contributions should follow the [PEP 8](https://www.python.org/dev/peps/p
 
 - Maximum line length is 119 characters.
 
-We use the [pep8](https://pypi.python.org/pypi/pep8) and [Pylint](https://www.pylint.org/) tools to enforce the style guidelines. Currently we aren't enforcing code style within testing modules.
+We use the following tools to enforce style guidelines:
+- [pep8](https://pypi.python.org/pypi/pep8): for enforcing PEP 8
+- [Pylint](https://www.pylint.org/): for enforcing PEP 8 and other style guidlines
+- [radon](https://radon.readthedocs.io/en/latest/intro.html): for limiting [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity)
+- [codeclimate-duplication](https://github.com/codeclimate/codeclimate-duplication): for detecting [code clones](https://en.wikipedia.org/wiki/Duplicate_code)
+
+Currently we aren't enforcing style guidelines within the testing modules.
 
 ## PEP 8
 
@@ -28,13 +38,7 @@ If you use `# pylint: disable=`, you should include a comment explaining why the
 
 ## Code Climate
 
-[Code Climate](https://codeclimate.com/) is used to run the following quality checks on each commit:
-
-- `pep8` (see above)
-- `radon` for limiting [cyclomatic complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity)
-- `duplication` for detecting [code clones](https://en.wikipedia.org/wiki/Duplicate_code)
-
-The configuration is maintained in the [.codeclimate.yml](https://github.com/twschiller/open-synthesis/blob/master/.codeclimate.yml) file.
+[Code Climate](https://codeclimate.com/) is used to run the `pep8`, `radon`, and `codeclimate-duplication` checks on each commit and PR. The configuration is maintained in the [.codeclimate.yml](https://github.com/twschiller/open-synthesis/blob/master/.codeclimate.yml) file.
 
 # Testing
 
