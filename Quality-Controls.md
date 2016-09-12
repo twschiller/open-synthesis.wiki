@@ -1,17 +1,17 @@
-# Goals
-
 [![Build Status](https://travis-ci.org/twschiller/open-synthesis.svg?branch=master)](https://travis-ci.org/twschiller/open-synthesis)
 [![Coverage Status](https://coveralls.io/repos/github/twschiller/open-synthesis/badge.svg?branch=master)](https://coveralls.io/github/twschiller/open-synthesis?branch=master)
 [![Code Climate Status](https://codeclimate.com/github/twschiller/open-synthesis/badges/gpa.svg)](https://codeclimate.com/github/twschiller/open-synthesis)
 [![Codacy Status](https://api.codacy.com/project/badge/Grade/f223127c989847b9b67cb63ace3ab086)](https://www.codacy.com/app/todd-schiller/open-synthesis)
 
-The goals of the project's automated quality controls are to:
+# Goals
+
+The goals of the project's quality standards are to:
 
 - Enable contributors to be immediately productive
 - Reduce unnecessary effort when reviewing contributions
 - Promote the stability (i.e. of functionality) and security of the software
 
-However, automated tools have limitations and can produce false positives. *We should never degrade the quality of the code (e.g., readability) to accommodate the tools.* Instead, in these cases, we should document the limitation and ignore the warning.
+We use automated tools to enforce the standards. However, automated tools have limitations and can produce false positives. *We should never degrade the quality of the code (e.g., readability) to accommodate the tools.* Instead, in these cases, we should document the limitation and ignore the warning.
 
 # Code Style (Linting)
 
