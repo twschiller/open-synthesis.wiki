@@ -75,6 +75,12 @@ python manage.py check --deploy
 
 The `--deploy` flag runs additional checks for deployment environments (e.g., making sure that `DEBUG` is `False`).
 
+# Performance Profiling
+
+## ORM Access Pattern
+
+We use [nplusone](https://github.com/jmcarp/nplusone) during testing and when running in DEBUG mode to detect potential N+1 access patterns.
+
 # Security Scanning
 
 Aside from the [checks performed by Django's system checks](https://docs.djangoproject.com/en/1.10/ref/checks/#security), we do not currently have any automatic checks for application security. See: https://github.com/twschiller/open-synthesis/issues/63
