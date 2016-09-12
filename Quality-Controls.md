@@ -55,9 +55,7 @@ All new code should include tests that:
 - Have a reasonable set of test oracles (assertions) to determine whether or not the test passed
 - If you use `#pragma: no cover`, you should include a comment explaining why the code should be excluded from coverage reporting.
 
-The code coverage configuration is maintained in the [.coveragerc](https://github.com/twschiller/open-synthesis/blob/master/.coveragerc) file.
-
-[Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
+The code coverage configuration is maintained in the [.coveragerc](https://github.com/twschiller/open-synthesis/blob/master/.coveragerc) file. [Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
 
 # Security Scanning
 
