@@ -1,10 +1,10 @@
-## Code Style / Linting
+## Code Style (Linting)
 
 Python contributions should follow the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guidelines, with the following modifications:
 
 - Maximum line length is 119 characters.
 
-We use the [pep8](https://pypi.python.org/pypi/pep8) and [Pylint](https://www.pylint.org/) tools to enforce the style guidelines.
+We use the [pep8](https://pypi.python.org/pypi/pep8) and [Pylint](https://www.pylint.org/) tools to enforce the style guidelines. Currently we aren't enforcing code style within testing modules.
 
 ### PEP 8 Configuration
 
@@ -12,15 +12,20 @@ The `pep8` configuration for the project is maintained in the [tox.ini](tox.ini)
 
 ### Pylint Configuration
 
-The `Pylint` configuration for the project is maintained in the [pylintrc](pylintrc) file. 
+The `Pylint` configuration for the project is maintained in the [pylintrc](pylintrc) file. We use the default configuration along with some adjustments to account for the Django framework's behavior. For example, Django's ORM adds an `objects` member to each model.
+
+If you use `# pylint: disable=`, you should include a comment explaining why the check should be disabled. For example:
+
+    def __str__(self):
+        # NOTE: Django's ORM automatically generates a get_xxx_display() member variable
+        return self.get_value_display()  # pylint: disable=no-member
 
 ## Testing
 
-New code should include tests that:
+All new code should include tests that:
 
 - Exercise each new line of code
 - Have a reasonable set of test oracles (assertions) to determine whether or not the test passed
-- If you use `#pragma: no cover`, you should include a comment explaining why the code should be excluded from coverage
-reporting.
+- If you use `#pragma: no cover`, you should include a comment explaining why the code should be excluded from coverage reporting.
 
 The code coverage configuration is maintained in the [.coveragerc](.coveragerc) file.
