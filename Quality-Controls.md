@@ -65,11 +65,15 @@ The code coverage configuration is maintained in the [.coveragerc](https://githu
 
 # Django Configuration
 
-We use [Django's system check framework](https://docs.djangoproject.com/en/1.10/ref/checks/) to identify common problems. [Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
+We use [Django's system check framework](https://docs.djangoproject.com/en/1.10/ref/checks/) to identify common problems. [Travis CI](https://travis-ci.org/) is used to run the system checks for each commit and PR.
+
+To run the system checks locally, use: 
 
 ```sh
 python manage.py check --deploy
 ```
+
+The `--deploy` flag runs additional checks for deployment environments (e.g., making sure that `DEBUG` is `False`).
 
 # Security Scanning
 
