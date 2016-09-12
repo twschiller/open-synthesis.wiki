@@ -1,4 +1,10 @@
-## Code Style (Linting)
+# Goals
+
+- Enable contributors to be immediately productive
+- Reduce unnecessary effort when reviewing contributions
+- Promote the stability (i.e. of functionality) and security of the software
+
+# Code Style (Linting)
 
 Python contributions should follow the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guidelines, with the following modifications:
 
@@ -6,11 +12,11 @@ Python contributions should follow the [PEP 8](https://www.python.org/dev/peps/p
 
 We use the [pep8](https://pypi.python.org/pypi/pep8) and [Pylint](https://www.pylint.org/) tools to enforce the style guidelines. Currently we aren't enforcing code style within testing modules.
 
-### PEP 8 Configuration
+## PEP 8
 
 The `pep8` configuration for the project is maintained in the [tox.ini](tox.ini) file.
 
-### Pylint Configuration
+## Pylint
 
 The `Pylint` configuration for the project is maintained in the [pylintrc](pylintrc) file. We use the default configuration along with some adjustments to account for the Django framework's behavior. For example, Django's ORM adds an `objects` member to each model.
 
@@ -20,7 +26,7 @@ If you use `# pylint: disable=`, you should include a comment explaining why the
         # NOTE: Django's ORM automatically generates a get_xxx_display() member variable
         return self.get_value_display()  # pylint: disable=no-member
 
-## Testing
+# Testing
 
 All new code should include tests that:
 
@@ -29,3 +35,7 @@ All new code should include tests that:
 - If you use `#pragma: no cover`, you should include a comment explaining why the code should be excluded from coverage reporting.
 
 The code coverage configuration is maintained in the [.coveragerc](.coveragerc) file.
+
+# Security Scanning
+
+See: https://github.com/twschiller/open-synthesis/issues/63
