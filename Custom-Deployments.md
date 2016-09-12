@@ -8,24 +8,6 @@ Running your own instance of the Open Synthesis platform enables you to establis
 
 In the future, you will also be able to configure moderation requirements/behavior.
 
-## Configuration Options
-
-### Required Options
-* `SITE_NAME`: The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use "Open Synthesis" as the name because may cause confusion with the official website.
-* `SITE_DOMAIN`: The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app
-* `ADMIN_EMAIL_ADDRESS`: Website admin's email address. Used as default email address for sending/receiving email
-* `DJANGO_SECRET_KEY`: A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you.
-
-### Optional Account Options
-* `ACCOUNT_REQUIRED`: Whether a user must have an account to access the site (default=`False`)
-* `ACCOUNT_EMAIL_REQUIRED`: Whether users must provide a valid email before using the service (default=`True`)
-* `INVITE_REQUIRED`: Whether a user must receive an invitation to join the site (default=`False`)
-
-### Other Options
-* `DEBUG`: Whether or not the application is running in DEBUG mode (default=`False`). **DO NOT ENABLE IN PRODUCTION.**
-* `DEFAULT_FROM_EMAIL`: Default email address for sending emails to users (defaults to the value of `ADMIN_EMAIL_ADDRESS`)
-* `ROLLBAR_ENABLED`: Whether or not warnings and errors should be sent to Rollbar for analysis (default=`True`)
-
 # Deploying to Heroku
 
 [Heroku](https://heroku.com) is a Platform-as-as-Service (PaaS) provider that provides scalable hosting for Django-powered websites.
@@ -36,18 +18,18 @@ The Heroku button allows you to create a basic deployment with a single click. T
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
-Before deploying, Heroku will ask you to configure your deployment. Refer to the configuration options above.
+Before deploying, Heroku will ask you to configure your deployment. Refer to the Configuration Options section below for information about the available options. 
 
 ## Heroku CLI
+
+Download and install [the Heroku Command Line](https://devcenter.heroku.com/articles/heroku-command-line)
 
 Create a new Heroku application:
 ```sh
 $ heroku create
 ```
 
-"heroku-postgresql", "rollbar:free", "sendgrid:starter", "memcachier:dev"
-
-Provision the addons for the application:
+Provision the addons for the application. Note, if you plan on having a significant number of users, you may need to [upgrade to paid versions of the addons](https://devcenter.heroku.com/articles/managing-add-ons#upgrade-an-add-on).
 ```sh
 $ heroku addons:create heroku-postgresql
 $ heroku addons:create rollbar:free
@@ -55,9 +37,13 @@ $ heroku addons:create sendgrid:starter
 $ heroku addons:create memcachier:dev
 ```
 
-Set the application's environment configuration (see configuration options above):
+Set the application's environment configuration. Refer to the Configuration Options section below for details. Note that `DJANGO_SECRET_KEY` should be a random string containing least 50 characters (do not use '...').
+
 ```sh
-heroku config:set SITE_NAME="My Deployment"
+$ heroku config:set SITE_NAME="Custom Synthesis"
+$ heroku config:set SITE_DOMAIN="www.customdomain.com"
+$ heroku config:set ADMIN_EMAIL_ADDRESS="admin@customdomain.com"
+$ heroku config:set DJANGO_SECRET_KEY="..."
 ```
 
 Deploy the application:
@@ -80,3 +66,21 @@ Open the application in your browser:
 ```sh
 $ heroku open
 ```
+
+# Configuration Options
+
+### Required Options
+* `SITE_NAME`: The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use "Open Synthesis" as the name because may cause confusion with the official website.
+* `SITE_DOMAIN`: The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app
+* `ADMIN_EMAIL_ADDRESS`: Website admin's email address. Used as default email address for sending/receiving email
+* `DJANGO_SECRET_KEY`: A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you.
+
+### Account Options (Optional)
+* `ACCOUNT_REQUIRED`: Whether a user must have an account to access the site (default=`False`)
+* `ACCOUNT_EMAIL_REQUIRED`: Whether users must provide a valid email before using the service (default=`True`)
+* `INVITE_REQUIRED`: Whether a user must receive an invitation to join the site (default=`False`)
+
+### Other Options (Optional)
+* `DEBUG`: Whether or not the application is running in DEBUG mode (default=`False`). **DO NOT ENABLE IN PRODUCTION.**
+* `DEFAULT_FROM_EMAIL`: Default email address for sending emails to users (defaults to the value of `ADMIN_EMAIL_ADDRESS`)
+* `ROLLBAR_ENABLED`: Whether or not warnings and errors should be sent to Rollbar for analysis (default=`True`)
