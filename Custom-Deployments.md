@@ -1,0 +1,51 @@
+# Custom Deployments
+
+Running your own instance of the Open Synthesis platform enables you to establish the policies that are best for your community. For example: 
+
+* Members-only: a user must be logged-in to view pages
+* Invitation-only: the administrator must invite a user for them to be able to signup
+* Email-optional: a user doesn't need a valid email address to create an account/use the site
+
+In the future, you will also be able to configure moderation requirements/behavior.
+
+## Configuration Options
+
+### Required Options
+* `SITE_NAME`: The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use "Open Synthesis" as the name because may cause confusion with the official website.
+* `SITE_DOMAIN`: The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app
+* `ADMIN_EMAIL_ADDRESS`: Website admin's email address. Used as default email address for sending/receiving email
+* `DJANGO_SECRET_KEY`: A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you.
+
+### Optional Account Options
+* `ACCOUNT_REQUIRED`: Whether a user must have an account to access the site (default=`False`)
+* `ACCOUNT_EMAIL_REQUIRED`: Whether users must provide a valid email before using the service (default=`True`)
+* `INVITE_REQUIRED`: Whether a user must receive an invitation to join the site (default=`False`)
+
+### Other Options
+* `DEBUG`: Whether or not the application is running in DEBUG mode (default=`False`). **DO NOT ENABLE IN PRODUCTION.**
+* `DEFAULT_FROM_EMAIL`: Default email address for sending emails to users (defaults to the value of `ADMIN_EMAIL_ADDRESS`)
+* `ROLLBAR_ENABLED`: Whether or not warnings and errors should be sent to Rollbar for analysis (default=`True`)
+
+# Deploying to Heroku
+
+[Heroku](https://heroku.com) is a Platform-as-as-Service (PaaS) provider that provides scalable hosting for Django-powered websites.
+
+## Heroku Deploy Button
+
+The Heroku button allows you to create a basic deployment with a single click. The basic deployment is free to run on Heroku because it only makes use of a free dyno and basic addons.
+
+[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
+
+Before deploying, Heroku will ask you to configure your deployment. Refer to the configuration options above.
+
+## Heroku CLI
+
+```sh
+$ heroku create
+$ git push heroku master
+
+$ heroku run python manage.py migrate
+$ heroku run python manage.py loaddata source_tags
+$ heroku run python manage.py check --deploy
+$ heroku open
+```
