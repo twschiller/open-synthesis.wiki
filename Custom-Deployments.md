@@ -67,6 +67,11 @@ Check the application is configured properly:
 $ heroku run python manage.py check --deploy
 ```
 
+Create a superuser (admin) account:
+```sh
+$ heroku run python manage.py createsuperuser
+```
+
 Ensure that at least one instance of the application is running:
 ```sh
 $ heroku ps:scale web=1
