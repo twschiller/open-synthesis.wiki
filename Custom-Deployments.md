@@ -67,6 +67,8 @@ Ensure that at least one instance of the application is running:
 $ heroku ps:scale web=1
 ```
 
+NOTE: Heroku's free dynos [sleep after 30 minutes of inactivity](https://devcenter.heroku.com/articles/free-dyno-hours). For information about upgrading/scaling your application, refer to the [Heroku Documentation](https://devcenter.heroku.com/articles/dynos#the-dyno-manager)
+
 Open the application in your browser:
 ```sh
 $ heroku open
