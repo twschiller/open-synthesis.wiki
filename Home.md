@@ -1,7 +1,6 @@
 Welcome to the Open Synthesis wiki!
 
-Visit the [Quality Controls article](Quality-Controls) for a discussion of the quality standards and the automated we run on commits and pull requests.
-
-Visit the [Reading List](Reading-List) to improve your intelligence analysis and decision making.
-
-Visit the [Design Decisions article](Design-Decisions) for justification around design and architecture decisions.
+* [Custom Deployments](Custom-Deployments): instructions for running your own instance of Open Synthesis
+* [Quality Controls article](Quality-Controls): a discussion of the quality standards and the automated we run on commits and pull requests.
+* [Reading List](Reading-List): a list of references to improve your intelligence analysis and decision making.
+* [Design Decisions article](Design-Decisions): justification around design and architecture decisions.
