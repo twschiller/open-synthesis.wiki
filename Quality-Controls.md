@@ -15,10 +15,6 @@ However, automated tools have limitations and can produce false positives. *We s
 
 # Code Style (Linting)
 
-Python contributions should follow the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guidelines, with the following modifications:
-
-- Maximum line length is 119 characters.
-
 We use the following tools to enforce style guidelines:
 - [pep8](https://pypi.python.org/pypi/pep8): for enforcing PEP 8
 - [Pylint](https://www.pylint.org/): for enforcing PEP 8 and other style guidlines
@@ -28,6 +24,10 @@ We use the following tools to enforce style guidelines:
 Currently we aren't enforcing style guidelines within the testing modules.
 
 ## PEP 8
+
+Python contributions should follow the [PEP 8](https://www.python.org/dev/peps/pep-0008/) style guidelines, with the following modifications:
+
+- Maximum line length is 119 characters.
 
 The `pep8` configuration for the project is maintained in the [tox.ini](https://github.com/twschiller/open-synthesis/blob/master/tox.ini) file.
 
@@ -47,13 +47,19 @@ You can use the `# pylint: disable=` directive to disable one or more checks for
 
 [Code Climate](https://codeclimate.com/) is used to run the `pep8`, `radon`, and `codeclimate-duplication` checks on each commit and PR. The configuration is maintained in the [.codeclimate.yml](https://github.com/twschiller/open-synthesis/blob/master/.codeclimate.yml) file.
 
+## HTML/CSS
+
+We currently are not linting the HTML templates and/or HTML produced by Django. See https://github.com/twschiller/open-synthesis/issues/67.
+
 # Testing
 
-All new code should include tests that:
+> [T]esting can be used very effectively to show the presence of bugs but never to show their absence. - Edsger W. Dijkstra
 
+All new code should include tests that:
 - Exercise each new line of code
 - Have a reasonable set of test oracles (assertions) to determine whether or not the test passed
-- If you use `#pragma: no cover`, you should include a comment explaining why the code should be excluded from coverage reporting.
+- When fixing a bug, a test should be introduced that reproduces/detects the bug. That is, the test fails for the previous version of the code, but succeeds in the fixed version
+- If you use `#pragma: no cover` to exclude a block from coverage reporting, you should include a comment explaining why the code should be excluded
 
 The code coverage configuration is maintained in the [.coveragerc](https://github.com/twschiller/open-synthesis/blob/master/.coveragerc) file. [Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
 
