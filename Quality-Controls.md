@@ -65,4 +65,8 @@ The code coverage configuration is maintained in the [.coveragerc](https://githu
 
 # Security Scanning
 
-See: https://github.com/twschiller/open-synthesis/issues/63
+We do not currently have any automatic checks that run for application security. See: https://github.com/twschiller/open-synthesis/issues/63
+
+# Accessibility Scanning
+
+We do not currently have any automatic checks that run for accessibility. See: https://github.com/twschiller/open-synthesis/issues/56
