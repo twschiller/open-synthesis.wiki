@@ -67,9 +67,13 @@ The code coverage configuration is maintained in the [.coveragerc](https://githu
 
 We use [Django's system check framework](https://docs.djangoproject.com/en/1.10/ref/checks/) to identify common problems. [Travis CI](https://travis-ci.org/) is used to run the test suite for each commit and PR.
 
+```sh
+python manage.py check --deploy
+```
+
 # Security Scanning
 
-Aside from the checks performed by Django's system checks (see above), we do not currently have any automatic checks for application security. See: https://github.com/twschiller/open-synthesis/issues/63
+Aside from the [checks performed by Django's system checks](https://docs.djangoproject.com/en/1.10/ref/checks/#security), we do not currently have any automatic checks for application security. See: https://github.com/twschiller/open-synthesis/issues/63
 
 # Accessibility Scanning
 
