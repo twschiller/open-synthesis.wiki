@@ -5,7 +5,7 @@
 [![Code Climate Status](https://codeclimate.com/github/twschiller/open-synthesis/badges/gpa.svg)](https://codeclimate.com/github/twschiller/open-synthesis)
 [![Codacy Status](https://api.codacy.com/project/badge/Grade/f223127c989847b9b67cb63ace3ab086)](https://www.codacy.com/app/todd-schiller/open-synthesis)
 
-The goal of the automated quality controls is to:
+The goals of the project's automated quality controls are to:
 
 - Enable contributors to be immediately productive
 - Reduce unnecessary effort when reviewing contributions
