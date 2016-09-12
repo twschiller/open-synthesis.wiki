@@ -40,12 +40,43 @@ Before deploying, Heroku will ask you to configure your deployment. Refer to the
 
 ## Heroku CLI
 
+Create a new Heroku application:
 ```sh
 $ heroku create
-$ git push heroku master
+```
 
+"heroku-postgresql", "rollbar:free", "sendgrid:starter", "memcachier:dev"
+
+Provision the addons for the application:
+```sh
+$ heroku addons:create heroku-postgresql
+$ heroku addons:create rollbar:free
+$ heroku addons:create sendgrid:starter
+$ heroku addons:create memcachier:dev
+```
+
+Set the application's environment configuration (see configuration options above):
+```sh
+heroku config:set SITE_NAME="My Deployment"
+```
+
+Deploy the application:
+```sh
+$ git push heroku master
+```
+
+Perform the initial database setup:
+```sh
 $ heroku run python manage.py migrate
 $ heroku run python manage.py loaddata source_tags
+```
+
+Check the application is configured properly:
+```sh
 $ heroku run python manage.py check --deploy
+```
+
+Open the application in your browser:
+```sh
 $ heroku open
 ```
