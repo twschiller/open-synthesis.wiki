@@ -14,7 +14,7 @@ In the future, you will also be able to configure moderation requirements/behavi
 
 ## Heroku Deploy Button
 
-The Heroku button allows you to create a basic deployment with a single click. The basic deployment is free to run on Heroku because it only makes use of a free dyno and basic addons.
+The Heroku button allows you to create a basic deployment with a single click. The basic deployment is free to run on Heroku because it only makes use of a free dyno and basic addons. NOTE: Heroku's free dynos [sleep after 30 minutes of inactivity](https://devcenter.heroku.com/articles/free-dyno-hours).
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy)
 
@@ -37,7 +37,7 @@ $ heroku addons:create sendgrid:starter
 $ heroku addons:create memcachier:dev
 ```
 
-Set the application's environment configuration. Refer to the Configuration Options section below for details. Note that `DJANGO_SECRET_KEY` should be a random string containing least 50 characters (do not use '...').
+Set the application's environment configuration. Refer to the Configuration Options section below for details. Note that `DJANGO_SECRET_KEY` should be a random string containing least 50 characters (do not use '`...`').
 
 ```sh
 $ heroku config:set SITE_NAME="Custom Synthesis"
@@ -60,6 +60,11 @@ $ heroku run python manage.py loaddata source_tags
 Check the application is configured properly:
 ```sh
 $ heroku run python manage.py check --deploy
+```
+
+Ensure that at least one instance of the application is running:
+```sh
+$ heroku ps:scale web=1
 ```
 
 Open the application in your browser:
