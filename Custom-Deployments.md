@@ -100,7 +100,7 @@ To add a project news entry, click the button "+ Add" to the right of the "Proje
 
 ## Adding/Modifying Source Tags
 
-To modify the set of source tags available. Click the "Evidence source tags" entry in the OPENACH section of the admin panel.
+To modify the set of source tags that analysts can tag evidence sources with. Click the "Evidence source tags" entry in the OPENACH section of the admin panel. Open Syntheses comes with a default set of source tags enabled.
 
 # Configuration Options
 
