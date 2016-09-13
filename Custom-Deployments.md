@@ -105,17 +105,26 @@ To modify the set of source tags that analysts can tag evidence sources with. Cl
 # Configuration Options
 
 ### Required Options
-* `SITE_NAME`: The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use the name "Open Synthesis" because may it cause confusion between your deployment and the official website.
-* `SITE_DOMAIN`: The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app
-* `ADMIN_EMAIL_ADDRESS`: Website admin's email address. Used as default email address for sending/receiving email
-* `DJANGO_SECRET_KEY`: A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you.
+
+| Option  | Description |
+| ------------- | ------------- |
+| `SITE_NAME`  | The name of your deployment, e.g., "Open Synthesis". If you are planning on running a public instance, please do not use the name "Open Synthesis" because may it cause confusion between your deployment and the official website  |
+| `SITE_DOMAIN` |  The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app  |
+| `ADMIN_EMAIL_ADDRESS` | Website admin's email address. Used as default email address for sending/receiving email |
+| `DJANGO_SECRET_KEY` | A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you. |
 
 ### Account Options (Optional)
-* `ACCOUNT_REQUIRED`: Whether a user must have an account to access the site (default=`False`)
-* `ACCOUNT_EMAIL_REQUIRED`: Whether users must provide a valid email before using the service (default=`True`)
-* `INVITE_REQUIRED`: Whether a user must receive an invitation to join the site (default=`False`)
+
+| Option  | Description | Default |
+| ------------- | ------------- | ------------- |
+| `ACCOUNT_REQUIRED` | Whether a user must have an account to access the site | `False` |
+| `ACCOUNT_EMAIL_REQUIRED` | Whether users must provide a valid email before using the service | `True` |
+| `INVITE_REQUIRED` | Whether a user must receive an invitation to join the site | `False` |
 
 ### Other Options (Optional)
-* `DEBUG`: Whether or not the application is running in DEBUG mode (default=`False`). **DO NOT ENABLE IN PRODUCTION.**
-* `DEFAULT_FROM_EMAIL`: Default email address for sending emails to users (defaults to the value of `ADMIN_EMAIL_ADDRESS`)
-* `ROLLBAR_ENABLED`: Whether or not warnings and errors should be sent to Rollbar for analysis (default=`True`)
+
+| Option  | Description | Default |
+| ------------- | ------------- | ------------- |
+| `DEBUG` | Whether or not the application is running in DEBUG mode. **DO NOT ENABLE IN PRODUCTION.** | `False` |
+| `DEFAULT_FROM_EMAIL` | Default email address for sending emails to users | defaults to the value of `ADMIN_EMAIL_ADDRESS` |
+| `ROLLBAR_ENABLED` | Whether or not warnings and errors should be sent to Rollbar for analysis | `True` |
