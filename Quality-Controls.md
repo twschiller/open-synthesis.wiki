@@ -44,6 +44,18 @@ You can use the `# pylint: disable=` directive to disable one or more checks for
 
 [Codacy](https://www.codacy.com/) and [Landscape.io](https://landspace.io) are used to run `Pylint` checks on each commit and PR.
 
+## Cyclomatic Complexity
+
+The project enforces a cyclomatic complexity ceiling of 10 inline with line with the [C4 Software Technology
+Reference Guide](https://www.sei.cmu.edu/reports/97hb001.pdf):
+
+| Cyclomatic Complexity | Risk Evaluation |
+| --------------------- | --------------- |
+| 1-10 | a simple program, without much risk |
+| 11-20 | more complex, moderate risk |
+| 21-50 | complex, high risk program |
+| greater than 50 | untestable program (very high risk) |
+
 ## Code Climate
 
 [Code Climate](https://codeclimate.com/) is used to run the `pep8`, `radon`, and `codeclimate-duplication` checks on each commit and PR. The configuration is maintained in the [.codeclimate.yml](https://github.com/twschiller/open-synthesis/blob/master/.codeclimate.yml) file.
