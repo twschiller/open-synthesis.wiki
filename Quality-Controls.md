@@ -78,7 +78,7 @@ To run the system checks locally, use:
 python manage.py check
 ```
 
-When deploying to production, uses the `--deploy`` flag to run additional checks for deployment environments. For example, making sure that `DEBUG` is `False`:
+When deploying to production, uses the `--deploy` flag to run additional checks for deployment environments. For example, making sure that `DEBUG` is `False`:
 
 ```sh
 python manage.py check --deploy
