@@ -10,6 +10,12 @@ Currently, you can configure the following policies for your deployment:
 
 In the future, you will also be able to configure moderation requirements/behavior.
 
+## Table of Contents
+
+- [Deploying to Heroku](Custom-Deployments#deploying-to-heroku)
+- [Administration](Custom-Deployments#administration)
+- [Configuration Options](Custom-Deployments#configuration-options)
+
 # Deploying to Heroku
 
 [Heroku](https://heroku.com) is a Platform-as-as-Service (PaaS) provider that provides scalable hosting for Django-powered websites.
