@@ -86,6 +86,18 @@ Open the application in your browser:
 $ heroku open
 ```
 
+# Administration
+
+Administration is performed via the admin panel available at `https://your-deployment.com/admin`.
+
+## Sending Invites
+
+To send an invite to a user, click the button "+ Add" to the right of the "Invites" row in the "Invites" section of the admin panel.
+
+## Adding Project News
+
+To add a project news entry, click the button "+ Add" to the right of the "Project Newss" row in the OPENACH section.
+
 # Configuration Options
 
 ### Required Options
