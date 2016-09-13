@@ -42,7 +42,7 @@ You can use the `# pylint: disable=` directive to disable one or more checks for
         # NOTE: Django's ORM automatically generates a get_xxx_display() member variable
         return self.get_value_display()  # pylint: disable=no-member
 
-[Codacy](https://www.codacy.com/) is used to run `Pylint` checks on each commit and PR.
+[Codacy](https://www.codacy.com/) and [Landscape.io](https://landspace.io) are used to run `Pylint` checks on each commit and PR.
 
 ## Code Climate
 
