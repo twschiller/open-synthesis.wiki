@@ -22,6 +22,8 @@ The Heroku button allows you to create a basic deployment with a single click. T
 
 Before deploying, Heroku will ask you to configure your deployment. Refer to the Configuration Options section below for information about the available options. 
 
+NOTE: the `ADMIN_PASSWORD` you set will be listed with the other application configuration variables on your application's settings page. After you deploy the application, you should [delete the `ADMIN_PASSWORD` configuration variable](https://devcenter.heroku.com/articles/config-vars#setting-up-config-vars-for-a-deployed-application).
+
 ## Heroku CLI
 
 Clone the platform from GitHub:
