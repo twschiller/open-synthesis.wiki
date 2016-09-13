@@ -88,7 +88,7 @@ $ heroku open
 
 # Administration
 
-Administration is performed via the admin panel available at `https://your-deployment.com/admin`.
+Administration is performed via the admin panel available at `https://your-deployment.com/admin/`.
 
 ## Sending Invites
 
@@ -96,7 +96,11 @@ To send an invite to a user, click the button "+ Add" to the right of the "Invit
 
 ## Adding Project News
 
-To add a project news entry, click the button "+ Add" to the right of the "Project Newss" row in the OPENACH section.
+To add a project news entry, click the button "+ Add" to the right of the "Project Newss" row in the OPENACH section of the admin panel.
+
+## Adding/Modifying Source Tags
+
+To modify the set of source tags available. Click the "Evidence source tags" entry in the OPENACH section of the admin panel.
 
 # Configuration Options
 
