@@ -51,6 +51,10 @@ You can use the `# pylint: disable=` directive to disable one or more checks for
 
 We currently are not linting the HTML templates and/or HTML produced by Django. See https://github.com/twschiller/open-synthesis/issues/67.
 
+# Documentation
+
+We use the [PEP 257](https://www.python.org/dev/peps/pep-0257/) docstring conventions.
+
 # Testing
 
 > [T]esting can be used very effectively to show the presence of bugs but never to show their absence. - Edsger W. Dijkstra
@@ -70,10 +74,14 @@ We use [Django's system check framework](https://docs.djangoproject.com/en/1.10/
 To run the system checks locally, use: 
 
 ```sh
-python manage.py check --deploy
+python manage.py check
 ```
 
-The `--deploy` flag runs additional checks for deployment environments (e.g., making sure that `DEBUG` is `False`).
+When deploying to production, uses the `--deploy`` flag to run additional checks for deployment environments. For example, making sure that `DEBUG` is `False`:
+
+```sh
+python manage.py check --deploy
+```
 
 # Performance Profiling
 
