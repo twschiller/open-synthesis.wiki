@@ -35,11 +35,19 @@ NOTE: the `ADMIN_PASSWORD` you set will be listed with the other application con
 Clone the platform from GitHub:
 ```sh
 $ git clone https://github.com/twschiller/open-synthesis.git
+$ cd open-synthesis
 ```
 
 Create a new Heroku application (requires [the Heroku Command Line](https://devcenter.heroku.com/articles/heroku-command-line)):
 ```sh
-$ heroku create
+$ heroku create --buildpack heroku/python
+```
+
+Provision the nodejs [buildpack](https://devcenter.heroku.com/articles/buildpacks) for the deployment. The nodejs
+buildpack must be setup to execute before the python buildpack.
+
+```sh
+$ heroku buildpacks:add --index 1 heroku/nodejs
 ```
 
 Provision the addons for the application. Note, if you plan on having a significant number of users, you may need to [upgrade to paid versions of the addons](https://devcenter.heroku.com/articles/managing-add-ons#upgrade-an-add-on).
