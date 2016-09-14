@@ -43,8 +43,7 @@ Create a new Heroku application (requires [the Heroku Command Line](https://devc
 $ heroku create --buildpack heroku/python
 ```
 
-Provision the nodejs [buildpack](https://devcenter.heroku.com/articles/buildpacks) for the deployment. The nodejs
-buildpack must be setup to execute before the python buildpack.
+Provision the nodejs [buildpack](https://devcenter.heroku.com/articles/buildpacks) for the deployment. The `--index 1` option tells Heroku to execute the nodejs buildpack first during deployments.
 
 ```sh
 $ heroku buildpacks:add --index 1 heroku/nodejs
