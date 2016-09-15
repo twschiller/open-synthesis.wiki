@@ -142,4 +142,4 @@ To modify the set of source tags that analysts can tag evidence sources with. Cl
 | `EVIDENCE_REQUIRE_SOURCE` | Whether or not analysts must provide a corroborating source when adding a piece of evidence | `True` |
 | `DEFAULT_FROM_EMAIL` | Default email address for sending emails to users | defaults to the value of `ADMIN_EMAIL_ADDRESS` |
 | `ROLLBAR_ENABLED` | Whether or not warnings and errors should be sent to Rollbar for analysis | `True` |
-| `TWITTER_ACCOUNT` | The Twitter account associated with the deployment. | |
+| `TWITTER_ACCOUNT` | The Twitter account associated with the deployment. Used when a page is shared on Twitter. | |
