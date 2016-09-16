@@ -134,12 +134,19 @@ To modify the set of source tags that analysts can tag evidence sources with. Cl
 | `ACCOUNT_EMAIL_REQUIRED` | Whether users must provide a valid email before using the service | `True` |
 | `INVITE_REQUIRED` | Whether a user must receive an invitation to join the site | `False` |
 
+### Editing Options (Optional)
+
+| Option  | Description | Default |
+| ------------- | ------------- | ------------- |
+| `EVIDENCE_REQUIRE_SOURCE` | Whether or not analysts must provide a corroborating source when adding a piece of evidence | `True` |
+| `EDIT_REMOVE_ENABLE` | If enabled, anyone with edit rights for a hypothesis or piece of evidence can remove it | `True` |
+| `EDIT_AUTH_ANY` | If enabled, any authenticated user can modify boards, hypotheses, and pieces of evidence | `False` |
+
 ### Other Options (Optional)
 
 | Option  | Description | Default |
 | ------------- | ------------- | ------------- |
 | `DEBUG` | Whether or not the application is running in DEBUG mode. **DO NOT ENABLE IN PRODUCTION.** | `False` |
-| `EVIDENCE_REQUIRE_SOURCE` | Whether or not analysts must provide a corroborating source when adding a piece of evidence | `True` |
 | `DEFAULT_FROM_EMAIL` | Default email address for sending emails to users | defaults to the value of `ADMIN_EMAIL_ADDRESS` |
 | `ROLLBAR_ENABLED` | Whether or not warnings and errors should be sent to Rollbar for analysis | `True` |
 | `TWITTER_ACCOUNT` | The Twitter account associated with the deployment. Used when a page is shared on Twitter. | |
