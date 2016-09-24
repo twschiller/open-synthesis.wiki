@@ -150,5 +150,6 @@ To modify the set of source tags that analysts can tag evidence sources with. Cl
 | `ENVIRONMENT_NAME` | An identifier for the application environment, e.g., 'production' or 'development'. Current is only used in the Rollbar setup | 'development' if `DEBUG`, otherwise 'production' |
 | `DEFAULT_FROM_EMAIL` | Default email address for sending emails to users | defaults to the value of `ADMIN_EMAIL_ADDRESS` |
 | `ROLLBAR_ENABLED` | Whether or not warnings and errors should be sent to Rollbar for analysis | `True` |
+| `PRIVACY_URL` | URL for your deployment's privacy policy | 
 | `TWITTER_ACCOUNT` | The Twitter account associated with the deployment. Used when a page is shared on Twitter. | |
 | `BANNER_MESSAGE` | An alert / message to display on each page. URLs will be converted to links | |
