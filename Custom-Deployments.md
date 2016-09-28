@@ -115,6 +115,21 @@ To add a project news entry, click the button "+ Add" to the right of the "Proje
 
 To modify the set of source tags that analysts can tag evidence sources with. Click the "Evidence source tags" entry in the OPENACH section of the admin panel. Open Syntheses comes with a default set of source tags enabled.
 
+## Digest Emails
+
+To set up daily and weekly digests, you can use the [Heroku Scheduler add-on](https://elements.heroku.com/addons/scheduler). From the command line:
+
+```sh
+$ heroku addons:create scheduler:standard
+```
+
+```sh
+python manage.py senddigest daily
+python manage.py senddigest weekly
+```
+
+It's OK to run the weekly task on a daily basis. The digest will only send on the day configured by the `DIGEST_WEEKLY_DAY` environment variable (which defaults to Monday).
+
 # Configuration Options
 
 ### Required Options
