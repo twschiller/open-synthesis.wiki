@@ -123,6 +123,8 @@ To set up daily and weekly digests, you can use the [Heroku Scheduler add-on](ht
 $ heroku addons:create scheduler:standard
 ```
 
+Set up the following daily tasks:
+
 ```sh
 python manage.py senddigest daily
 python manage.py senddigest weekly
