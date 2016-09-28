@@ -166,7 +166,7 @@ It's OK to run the weekly task on a daily basis. The digest will only send on th
 | `DEBUG` | Whether or not the application is running in DEBUG mode. **DO NOT ENABLE IN PRODUCTION.** | `False` |
 | `ENVIRONMENT_NAME` | An identifier for the application environment, e.g., 'production' or 'development'. Current is only used in the Rollbar setup | 'development' if `DEBUG`, otherwise 'production' |
 | `DEFAULT_FROM_EMAIL` | Default email address for sending emails to users | defaults to the value of `ADMIN_EMAIL_ADDRESS` |
-| `DIGEST_WEEKLY_DAY` | The day of the week (0=Monday, 6=Sunday) to send out weekly digest emails to users | Default=0) |
+| `DIGEST_WEEKLY_DAY` | The day of the week (0=Monday, 6=Sunday) to send out weekly digest emails to users. Weekly digests are sent using the `sengdigest weekly` command | Default=0 |
 | `ROLLBAR_ENABLED` | Whether or not warnings and errors should be sent to Rollbar for analysis | `True` |
 | `PRIVACY_URL` | URL for your deployment's privacy policy | 
 | `TWITTER_ACCOUNT` | The Twitter account associated with the deployment. Used when a page is shared on Twitter. | |
