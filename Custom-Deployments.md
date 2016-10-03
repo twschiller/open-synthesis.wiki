@@ -172,3 +172,10 @@ It's OK to run the weekly task on a daily basis. The digest will only send on th
 | `PRIVACY_URL` | URL for your deployment's privacy policy | 
 | `TWITTER_ACCOUNT` | The Twitter account associated with the deployment. Used when a page is shared on Twitter. | |
 | `BANNER_MESSAGE` | An alert / message to display on each page. URLs will be converted to links | |
+
+### Service Options (Optional)
+
+| Option  | Description | Default |
+| ------------- | ------------- | ------------- |
+| `CELERY_BROKER_URL` | The broker, e.g., Redis, RabbitMQ, for Celery to use | defaults to the value of `REDIS_URL` |
+| `CELERY_RESULT_BACKEND` | The backend to use for results from Celery | defaults to the value of `REDIS_URL` |
