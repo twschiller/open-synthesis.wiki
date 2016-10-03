@@ -55,6 +55,7 @@ $ heroku addons:create heroku-postgresql
 $ heroku addons:create rollbar:free
 $ heroku addons:create sendgrid:starter
 $ heroku addons:create memcachier:dev
+$ heroku addons:create heroku-redis:hobby-dev
 ```
 
 Set the application's environment configuration. Refer to the Configuration Options section below for details. Note that `DJANGO_SECRET_KEY` should be a random string containing least 50 characters (do not use '`...`'). 
