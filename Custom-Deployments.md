@@ -106,7 +106,7 @@ Administration is performed via the admin panel available at `https://your-deplo
 
 ## Sending Invites
 
-To send an invite to a user, click the button "+ Add" to the right of the "Invites" row in the "Invites" section of the admin panel.
+To send an invite to a user, click the button "+ Add" to the right of the "Invites" row in the "Invites" section of the admin panel. NOTE: some email clients (e.g., Hotmail), have been flagging invites as spam. You should follow up with the invitee to make sure they've received their invite.
 
 ## Adding Project News
 
