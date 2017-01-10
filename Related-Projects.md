@@ -10,4 +10,4 @@
 * [Politifact](http://www.politifact.com/): fact-checking US politics
 
 # Other
-* [Truthy](http://truthy.indiana.edu/): "tools to explore how people spread ideas through online social networks."
+* [OSoME](http://truthy.indiana.edu/) (Observatory on Social Media): tools to explore how people spread ideas through online social networks.
