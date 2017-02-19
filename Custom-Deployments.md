@@ -100,6 +100,23 @@ Open the application in your browser:
 $ heroku open
 ```
 
+## Updating Let's Encrypt Certificate
+
+Run certbot's manual verification process:
+```sh
+$ sudo certbot certonly --manual -d www.opensynthesis.org
+```
+
+Set the `CERTBOT_PUBLIC_KEY` and `CERTBOT_SECRET_KEY` environment variables to the challenge and the response keys shown by the certbot.  The challenge is the key appearing in the challenge URL:
+
+> Make sure your web server displays the following content at
+> http://www.opensynthesis.org/.well-known/acme-challenge/[CERTBOT_PUBLIC_KEY] before continuing:
+
+Upload the generated SSL Keys to the Heroku instance:
+```sh
+sudo heroku certs:update /etc/letsencrypt/live/www.opensynthesis.org/fullchain.pem /etc/letsencrypt/live/www.opensynthesis.org/privkey.pem
+```
+
 # Administration
 
 Administration is performed via the admin panel available at `https://your-deployment.com/admin/`.
