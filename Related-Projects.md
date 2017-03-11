@@ -11,3 +11,4 @@
 
 # Other
 * [OSoME](http://truthy.indiana.edu/) (Observatory on Social Media): tools to explore how people spread ideas through online social networks.
+* [AllSides](http://www.allsides.com/): compiles news from multiple sources along the political spectrum
