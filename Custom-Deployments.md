@@ -28,6 +28,8 @@ The Heroku button allows you to create a basic deployment with a single click. T
 
 Before deploying, Heroku will ask you to configure your deployment. Refer to the Configuration Options section below for information about the available options. 
 
+After deploying, to enable email support (for digest emails, and invitations), you must [create a SendGrid API key](https://devcenter.heroku.com/articles/sendgrid#create-an-api-key) with the "Send Email" permission and [configure the `SENDGRID_API_KEY` environment for the application](https://devcenter.heroku.com/articles/sendgrid#setup-api-key-environment-variable) using the generated KEY.
+
 NOTE: the `ADMIN_PASSWORD` you set will be listed with the other application configuration variables on your application's settings page. After you deploy the application, you should [delete the `ADMIN_PASSWORD` configuration variable](https://devcenter.heroku.com/articles/config-vars#setting-up-config-vars-for-a-deployed-application).
 
 ## Heroku CLI
@@ -160,6 +162,11 @@ It's OK to run the weekly task on a daily basis. The digest will only send on th
 | `SITE_DOMAIN` |  The domain (including subdomain) that the deployment is being hosted at. On Heroku, this is should be set to `app-name.herokuapp.com` where `app-name` is the name the Heroku app  |
 | `ADMIN_EMAIL_ADDRESS` | Website admin's email address. Used as default email address for sending/receiving email |
 | `DJANGO_SECRET_KEY` | A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you. |
+
+### Email Options (Optional)
+| Option  | Description | Default |
+| ------------- | ------------- | ------------- |
+| `SENDGRID_API_KEY` | SendGrid API key for sending digest and invitation emails | |
 
 ### Account Options (Optional)
 
