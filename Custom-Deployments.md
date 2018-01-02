@@ -28,7 +28,7 @@ The Heroku button allows you to create a basic deployment with a single click. T
 
 Before deploying, Heroku will ask you to configure your deployment. Refer to the Configuration Options section below for information about the available options. 
 
-After deploying, to enable email support (for digest emails, and invitations), you must [create a SendGrid API key](https://devcenter.heroku.com/articles/sendgrid#create-an-api-key) with the "Send Email" permission and [configure the `SENDGRID_API_KEY` environment for the application](https://devcenter.heroku.com/articles/sendgrid#setup-api-key-environment-variable) using the generated KEY.
+To enable email support after deployment (for digest emails, and invitations), you must [create a SendGrid API key](https://devcenter.heroku.com/articles/sendgrid#create-an-api-key) with the "Send Email" permission and [configure the `SENDGRID_API_KEY` environment for the application](https://devcenter.heroku.com/articles/sendgrid#setup-api-key-environment-variable) using the generated KEY.
 
 NOTE: the `ADMIN_PASSWORD` you set will be listed with the other application configuration variables on your application's settings page. After you deploy the application, you should [delete the `ADMIN_PASSWORD` configuration variable](https://devcenter.heroku.com/articles/config-vars#setting-up-config-vars-for-a-deployed-application).
 
@@ -166,7 +166,7 @@ It's OK to run the weekly task on a daily basis. The digest will only send on th
 ### Email Options (Optional)
 | Option  | Description | Default |
 | ------------- | ------------- | ------------- |
-| `SENDGRID_API_KEY` | SendGrid API key for sending digest and invitation emails | |
+| `SENDGRID_API_KEY` | [SendGrid API key](https://devcenter.heroku.com/articles/sendgrid#obtaining-an-api-key) for sending digest and invitation emails | |
 
 ### Account Options (Optional)
 
