@@ -11,6 +11,7 @@ Seattle's [Living Voter's Guide](https://livingvotersguide.org/) for debating lo
 * [Emergent](http://www.emergent.info/): a real-time rumor tracker
 * [Snopes](http://www.snopes.com/): "the definitive Internet reference source for urban legends, folklore, myths, rumors, and misinformation."
 * [Politifact](http://www.politifact.com/): fact-checking US politics
+* [Metafact](https://metafact.io/): "Metafact is a crowd-sourced fact-checking platform powered by the world's scientific community. Anyone can share an article, claim or question in science & technology - we source hundreds of verified experts to share the evidence and publish a consensus on whether it is fact or fiction."
 
 # Other
 * [OSoME](http://truthy.indiana.edu/) (Observatory on Social Media): tools to explore how people spread ideas through online social networks.
