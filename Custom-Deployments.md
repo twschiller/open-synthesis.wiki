@@ -162,9 +162,13 @@ It's OK to run the weekly task on a daily basis. The digest will only send on th
 | `DJANGO_SECRET_KEY` | A secret key for verifying the integrity of signed cookies. The key should be a random sequence at least 50 characters long. If you are using the Heroku Deploy Button, a secret key will be generated automatically for you. |
 
 ### Email Options (Optional)
+Open Synthesis is configured to use SendGrid. You must either provide a username/password or an API key with the "Send Email" permission. On Heroku, the username/password environment variable are set automatically when you add the SendGrid add-on.
+
 | Option  | Description | Default |
 | ------------- | ------------- | ------------- |
-| `SENDGRID_API_KEY` | [SendGrid API key](https://devcenter.heroku.com/articles/sendgrid#obtaining-an-api-key) for sending digest and invitation emails | |
+| `SENDGRID_API_KEY` | [SendGrid API key](https://devcenter.heroku.com/articles/sendgrid#obtaining-an-api-key) for sending digest and invitation emails using the Sendgrid API | |
+| `SENDGRID_USERNAME` | SendGrid SMTP username | |
+| `SENDGRID_PASSWORD` | SendGrid SMTP password | |
 
 ### Account Options (Optional)
 
