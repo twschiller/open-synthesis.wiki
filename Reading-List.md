@@ -2,6 +2,7 @@
 
 * [Psychology of Intelligence Analysis](https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/books-and-monographs/psychology-of-intelligence-analysis/PsychofIntelNew.pdf), Richards J. Heuer, Jr.
 * [Quantitative Intelligence Analysis: Applied Analytic Models, Simulations, and Games](https://www.amazon.com/Quantitative-Intelligence-Analysis-Simulations-Professional/dp/1442235861), Edward Waltz
+* [Strategic Foresight: Nine Techniques for Business and Intelligence Analysis](https://web.archive.org/web/20161109230503/http://www.globalytica.com/wp-content/uploads/2016/03/Strategic-Foresight_Nine-Techniques.pdf)
 
 ## Measurement and Prediction
 
