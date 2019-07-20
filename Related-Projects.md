@@ -6,6 +6,7 @@ Seattle's [Living Voter's Guide](https://livingvotersguide.org/) for debating lo
 * [Economist Debates](http://debates.economist.com/): Oxford style of debating via an online forum
 * [Kialo](https://www.kialo.com/): a online debate platform with pros and cons
 * [LOOPY](http://ncase.me/loopy/): a tool for building and sharing systems diagrams
+* [Argdown](https://argdown.org/): Markdown-like syntax for mapping arguments 
 
 # Fact-Checking
 * [Emergent](http://www.emergent.info/): a real-time rumor tracker
