@@ -1,4 +1,5 @@
 # Synthesis Tools
+* [Aleph Data](https://docs.alephdata.org/): open-source data analysis tools for investigators
 * [argüman](http://en.arguman.org/): an open-source argument analysis platform
 * [Consider.it](https://consider.it/): an online tool for discussing decisions. Has powered sites such as 
 Seattle's [Living Voter's Guide](https://livingvotersguide.org/) for debating local ballot issues
