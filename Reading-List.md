@@ -15,3 +15,7 @@
 * [The Art of Thinking Clearly](https://www.amazon.com/Art-Thinking-Clearly-Rolf-Dobelli/dp/0062219693/), Rolf Dobelli
 * [Thinking, Fast and Slow](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555/), Daniel Kahneman
 
+## Denial and Deception
+
+* [Verification Handbook: A definitive guide to verifying digital content for emergency coverage](http://verificationhandbook.com/)
+* [Verification Handbook: For Disinformation And Media Manipulation](https://datajournalism.com/read/handbook/verification-3)
